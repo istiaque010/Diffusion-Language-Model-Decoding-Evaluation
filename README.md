@@ -50,57 +50,126 @@ For example, *f* = 7.6% and *n* = 500 give a floor of 2.4 points. If two decoder
 
 ## Reproduce the results
 
-There are three levels. The first two need only a CPU.
+| Level | What you do | What you need |
+| --- | --- | --- |
+| 1 | Recompute all numbers, figures and tables from our saved model outputs | Any computer, about a minute |
+| 2 | Run the tests of the decoders and the statistics | Any computer, a few minutes |
+| 3 | Decode and score the answers again | Linux and a large NVIDIA GPU, many hours |
 
-### Level 1: analysis, figures and tables (about a minute)
+Start with Level 1. It is enough to check every number reported here.
+
+### Level 1: recompute the results from the saved outputs
+
+**Step 1. Get the code and install the packages** (Python 3.12):
 
 ```bash
 git clone https://github.com/istiaque010/Diffusion-Language-Model-Decoding-Evaluation.git
 cd Diffusion-Language-Model-Decoding-Evaluation
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+```
+
+**Step 2. Run everything:**
+
+```bash
 python reproduce.py
 ```
 
-This recomputes every file in `results/main/*.json`, `figures/` and `tables/` from the saved outputs. Random seeds are fixed, so the numbers match the stored ones.
+The last line should be `done: see results/main/*.json, figures/ and tables/results.md`. A NumPy warning "Mean of empty slice" during `anatomy.py` is expected.
 
-### Level 2: tests
+**Step 3. Check that nothing changed:**
+
+```bash
+git diff --stat -- results literature tables
+```
+
+No output means that your numbers are identical to ours. Random seeds are fixed. The figure files can differ in a few bytes, because PDF files store their creation time.
+
+**Which script produces which result**
+
+| Result | Expected value | Script | Output |
+| --- | --- | --- | --- |
+| Batch size does not favor a decoder | p = 0.71 (Dream), 0.51 (LLaDA) | `code/analyze_batch.py` | `analysis_test.json`, key `P1` |
+| Changed outcomes and noise floors | 3 to 12%; 1.9 to 3.0 points at *n* = 500 | `code/analyze_batch.py` | `analysis_test.json`, key `P2` |
+| Decoder gaps with 95% intervals | see [tables/results.md](tables/results.md) | `code/analyze_batch.py` | `analysis_test.json`, key `P3` |
+| Published gaps below the floor | 163 of 211; smallest estimate 128 | `literature/survey.py` | `literature/survey.json`, key `summary` |
+| Single precision against bfloat16 | 1 and 21 of 300 outcomes change | `code/posthoc.py` | `posthoc_test.json`, key `fp32 …` |
+| float16 against bfloat16 | Dream 2.0 and 9.2%; LLaDA 2.2 and 6.0% | `code/analyze_float16.py` | `float16.json` |
+| Where answers start to differ; variance split | see figure `noise` | `code/anatomy.py` | `anatomy.json` |
+| Paired floor and required number of problems | keys `R1` and `R5` | `code/paired.py` | `paired.json` |
+
+Outputs without a folder are in `results/main/`.
+
+| Figure | Shows | Script |
+| --- | --- | --- |
+| `figures/method` | The approach and a real example | `code/plot_method.py` |
+| `figures/forest` | Decoder gaps with intervals at each batch size | `code/plot_results.py` |
+| `figures/noise` | Changed outcomes, divergence, variance split | `code/plot_results.py` |
+| `figures/survey_scatter` | Published gaps against the noise floor | `code/plot_results.py` |
+| `figures/protocols` | Effect of precision and of averaging batch sizes | `code/plot_results.py` |
+
+To run one analysis alone, use the commands listed in `reproduce.py`, in the same order: later scripts read the files of earlier ones.
+
+### Level 2: run the tests
 
 ```bash
 python -m pytest tests
 ```
 
-The tests run the decoders on a small random network in double precision. They check that batching and padding do not change any answer, that batch size 1 equals an independent one-problem implementation, and that the statistical tests behave correctly on synthetic data.
+All 14 tests should pass. They run the decoders on a small random network in double precision and check that batching and padding do not change any answer, that batch size 1 equals a separate one-problem implementation, and that the statistical tests behave correctly on synthetic data.
 
-### Level 3: decode again on a GPU
+### Level 3: decode the answers again
 
-You need Linux and an NVIDIA GPU that holds an 8B model in bfloat16. We used an A40 with 48 GB; single precision needs about twice as much memory for the weights. Models and benchmarks are downloaded from Hugging Face at fixed revisions.
+You need Linux and an NVIDIA GPU that holds an 8B model in bfloat16. We used an A40 with 48 GB; single precision needs about twice as much memory for the weights. The whole study took about 60 hours on A40 GPUs. Models and benchmarks are downloaded from Hugging Face at fixed revisions.
+
+> **Warning.** `grade.py` executes code written by a language model. Its time and memory limits are not a sandbox. Run it only on a disposable machine or in a container.
+
+**Step 1. Install the GPU packages** in a new environment:
 
 ```bash
 pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
 pip install -r requirements-gpu.txt
-
-# one file per condition: decoder:batch size:precision
-python code/run_batch.py --model dream --split test --out rerun --conds fd:1:bf16,fd:4:bf16,fd:16:bf16
-# single precision, on a fixed subset of 60 problems (40 for LLaDA)
-python code/run_batch.py --model dream --split test --out rerun --conds fd:1:fp32,fd:16:fp32 --sub 60
-# score the answers
-python code/grade.py rerun/*.jsonl
 ```
 
-Decoders are `fd` (Fast-dLLM), `dapd` and `dawn`; models are `dream` and `llada`. An interrupted run continues where it stopped.
-
-> **Warning.** `grade.py` executes code written by a language model. Its time and memory limits are not a sandbox. Run it only on a disposable machine or in a container.
-
-A new run in half precision will not match our outputs token by token on other hardware or software. That is the effect studied here.
-
-**Float16 runs.** These used two T4 GPUs on Kaggle. `float16/build.py` packs the code into one Kaggle script (set `KAGGLE_USERNAME` first):
+**Step 2. Decode in bfloat16.** Each condition is written as `decoder:batch size:precision`. Decoders are `fd` (Fast-dLLM), `dapd` and `dawn`. An interrupted run continues where it stopped.
 
 ```bash
-python float16/build.py dream-fp16 test 250 11 fd:1,fd:16 fp16 dream
+for model in dream llada; do
+  for d in fd dapd dawn; do
+    python code/run_batch.py --model $model --split test --out rerun --conds $d:1:bf16,$d:4:bf16,$d:16:bf16
+  done
+done
 ```
 
-The worker sets `CUDA_LAUNCH_BLOCKING=1`, because our first runs at batch size 16 crashed on the T4 without it.
+For a shorter check, run one model only.
+
+**Step 3. Decode the single-precision subset** (optional; 60 problems for Dream, 40 for LLaDA):
+
+```bash
+C=fd:1:fp32,fd:16:fp32,dapd:1:fp32,dapd:16:fp32,dawn:1:fp32,dawn:16:fp32
+python code/run_batch.py --model dream --split test --out rerun --conds $C --sub 60
+python code/run_batch.py --model llada --split test --out rerun --conds $C --sub 40
+```
+
+**Step 4. Score the answers and analyze them:**
+
+```bash
+python code/grade.py rerun/*-bf16.jsonl      # and rerun/*-fp32.jsonl after Step 3
+python code/analyze_batch.py rerun test
+```
+
+The analysis needs all nine bfloat16 conditions of a model. It writes `rerun/analysis_test.json`, which has the same format as `results/main/analysis_test.json`, so the two files can be compared directly.
+
+**What to expect.** Your answers will not match ours token by token on other hardware or software, because half-precision rounding differs. That is the effect studied here. Accuracies should agree within about the noise floor, and the share of changed outcomes should be of similar size.
+
+**Float16 runs** (optional). These used two T4 GPUs on Kaggle. `float16/build.py` packs the code into one Kaggle script; set `KAGGLE_USERNAME` first:
+
+```bash
+python float16/build.py dream-fp16 test 250 11 fd:1,fd:16 fp16 dream   # name, split, problems, hours, conditions
+```
+
+Repeat it for `dapd` and `dawn`, and for `llada` with 200 problems. The worker also scores the answers. Put its `*.scored.jsonl` files in `results/float16/` and run `python code/analyze_float16.py`. The worker sets `CUDA_LAUNCH_BLOCKING=1`, because our first runs at batch size 16 crashed on the T4 without it.
 
 ## Repository layout
 
