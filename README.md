@@ -84,7 +84,7 @@ The last line should be `done: see results/main/*.json, figures/ and tables/resu
 git diff --stat -- results literature tables
 ```
 
-No output means that your numbers are identical to ours. Random seeds are fixed. The figure files can differ in a few bytes, because PDF files store their creation time.
+No output means that your numbers are identical to ours. On Windows, Git may print warnings about line endings (CRLF and LF); they can be ignored. Random seeds are fixed. The figure files can differ in a few bytes, because PDF files store their creation time.
 
 **Which script produces which result**
 
