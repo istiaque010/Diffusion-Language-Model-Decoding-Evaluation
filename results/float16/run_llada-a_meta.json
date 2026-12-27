@@ -1,0 +1,1 @@
+{"model": ["GSAI-ML/LLaDA-8B-Instruct", "08b83a6feb34df1a6011b80c3c00c7563e963b07"], "gpu": "Tesla T4", "gpus": 2, "torch": "2.11.0+cu130", "dtype": "fp16", "launch_blocking": "1", "done": {"fd:1": 200, "fd:16": 200, "dapd:1": 200}}

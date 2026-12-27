@@ -1,0 +1,1 @@
+{"resumed_at": [], "model": ["GSAI-ML/LLaDA-8B-Instruct", "08b83a6feb34df1a6011b80c3c00c7563e963b07"], "gpu": "Tesla T4", "torch": "2.11.0+cu130", "eos": [126081, 126348], "batch": 16, "dtype": "fp16"}

@@ -1,0 +1,245 @@
+﻿paper,arxiv,table,model,bench,n,method,best_other,gap,floor,floor_low,below,below_low,cell_check,cells
+OSDT,2511.02077,1,LLaDA,GSM8K,1319,76.0,75.0,1.0,1.87,1.09,True,True,aligned,row 3 col 1 [GSM8K] vs row 3 col 5 [GSM8K]
+OSDT,2511.02077,1,LLaDA,HumanEval,164,40.85,43.29,-2.44,5.73,3.05,True,True,aligned,row 4 col 1 [HumanEval] vs row 4 col 5 [HumanEval]
+STaRR,2601.04205,1,LLaDA-8B,GSM8K,1319,73.6,75.8,-2.2,1.87,1.09,False,False,aligned,row 2 col 5 [Gsm8k | Accuracy ↑] vs row 2 col 3 [Gsm8k | Accuracy ↑]
+STaRR,2601.04205,1,LLaDA-8B,MBPP,500,28.2,29.2,-1.0,3.18,1.73,True,True,aligned,row 5 col 5 [MBPP | Accuracy ↑] vs row 5 col 4 [MBPP | Accuracy ↑]
+STaRR,2601.04205,1,LLaDA-8B,MATH500,500,35.1,33.4,1.7,2.8,1.96,True,True,aligned,row 8 col 5 [MATH500 | Accuracy ↑] vs row 8 col 2 [MATH500 | Accuracy ↑]
+STaRR,2601.04205,1,LLaDA-8B,HumanEval,164,30.2,37.1,-6.9,5.73,3.05,False,False,aligned,row 11 col 5 [HumanEval | Accuracy ↑] vs row 11 col 3 [HumanEval | Accuracy ↑]
+STaRR,2601.04205,1,Dream-7B,GSM8K,1319,75.0,74.2,0.8,1.8,0.95,True,True,aligned,row 2 col 6 [Gsm8k | Accuracy ↑] vs row 2 col 7 [Gsm8k | Accuracy ↑]
+STaRR,2601.04205,1,Dream-7B,MBPP,500,57.2,53.8,3.4,2.35,1.36,False,False,aligned,row 5 col 9 [MBPP | Accuracy ↑] vs row 5 col 7 [MBPP | Accuracy ↑]
+STaRR,2601.04205,1,Dream-7B,MATH500,500,37.9,37.9,0.0,3.48,1.82,True,True,aligned,row 8 col 7 [MATH500 | Accuracy ↑] vs row 8 col 7 [MATH500 | Accuracy ↑]
+STaRR,2601.04205,1,Dream-7B,HumanEval,164,29.7,49.2,-19.5,5.21,2.39,False,False,aligned,row 11 col 9 [HumanEval | Accuracy ↑] vs row 11 col 7 [HumanEval | Accuracy ↑]
+PVF,2601.12247,1,LLaDA-Instruct,GSM8K,1319,79.75,79.62,0.13,1.87,1.09,True,True,aligned,row 7 col 2 [PVF] vs row 3 col 2 [Fast-dLLM]
+PVF,2601.12247,1,LLaDA-Instruct,HumanEval,164,46.66,47.56,-0.9,5.73,3.05,True,True,aligned,row 7 col 6 [PVF] vs row 3 col 6 [Fast-dLLM]
+PVF,2601.12247,1,LLaDA-Instruct,MATH,5000,40.24,40.9,-0.66,0.89,0.62,True,False,aligned,row 7 col 8 [PVF] vs row 5 col 8 [FreeDave]
+PVF,2601.12247,1,Dream-Instruct,GSM8K,1319,79.2,79.92,-0.72,1.8,0.95,True,True,aligned,row 14 col 2 [PVF] vs row 12 col 2 [FreeDave]
+PVF,2601.12247,1,Dream-Instruct,HumanEval,164,62.66,59.15,3.51,5.21,2.39,True,False,aligned,row 14 col 6 [PVF] vs row 12 col 6 [FreeDave]
+PVF,2601.12247,1,Dream-Instruct,MATH,5000,43.66,43.46,0.2,1.1,0.57,True,True,aligned,row 14 col 8 [PVF] vs row 10 col 8 [Fast-dLLM]
+DOS,2603.15340,2,LLaDA-Instruct,HumanEval,164,45.12,29.88,15.24,5.73,3.05,False,False,aligned,row 7 col 2 [DOS+EB] vs row 3 col 2 [KLASS]
+DOS,2603.15340,2,LLaDA-Instruct,MBPP,500,38.8,26.6,12.2,3.18,1.73,False,False,aligned,row 7 col 4 [DOS+EB] vs row 6 col 4 [Margin+EB]
+DOS,2603.15340,2,LLaDA-Instruct,GSM8K,1319,84.61,38.51,46.1,1.87,1.09,False,False,aligned,row 7 col 6 [DOS+EB] vs row 6 col 6 [Margin+EB]
+DOS,2603.15340,2,LLaDA-Instruct,MATH500,500,41.0,21.4,19.6,2.8,1.96,False,False,aligned,row 7 col 8 [DOS+EB] vs row 6 col 8 [Margin+EB]
+DOS,2603.15340,2,Dream-Instruct,HumanEval,164,58.54,29.27,29.27,5.21,2.39,False,False,aligned,row 13 col 2 [DOS+EB] vs row 12 col 2 [Margin+EB]
+DOS,2603.15340,2,Dream-Instruct,MBPP,500,51.0,41.2,9.8,2.35,1.36,False,False,aligned,row 13 col 4 [DOS+EB] vs row 12 col 4 [Margin+EB]
+DOS,2603.15340,2,Dream-Instruct,GSM8K,1319,79.98,31.84,48.14,1.8,0.95,False,False,aligned,row 13 col 6 [DOS+EB] vs row 9 col 6 [KLASS]
+DOS,2603.15340,2,Dream-Instruct,MATH500,500,45.4,15.4,30.0,3.48,1.82,False,False,aligned,row 13 col 8 [DOS+EB] vs row 12 col 8 [Margin+EB]
+DepCap,2604.15750,1,LLaDA-Instruct,GSM8K,1319,79.2,78.3,0.9,1.87,1.09,True,True,aligned,row 8 col 4 [Confidence | DepGA-Block | 18.7×3.12] vs row 4 col 4 [Confidence | |B0|=16 | 18.3×3.05]
+DepCap,2604.15750,1,LLaDA-Instruct,MATH500,500,40.4,40.2,0.2,2.8,1.96,True,True,aligned,row 7 col 10 [Confidence | AdaBlock | 18.4×3.07] vs row 22 col 10 [Confidence | |B0|=16 | 17.5×3.12]
+DepCap,2604.15750,1,LLaDA-Instruct,MBPP,500,41.0,41.2,-0.2,3.18,1.73,True,True,aligned,row 5 col 10 [Confidence | |B0|=32 | 19.6×3.27] vs row 4 col 10 [Confidence | |B0|=16 | 18.3×3.05]
+DepCap,2604.15750,1,LLaDA-Instruct,HumanEval,164,43.3,43.3,0.0,5.73,3.05,True,True,aligned,row 4 col 13 [Confidence | |B0|=16 | 18.3×3.05] vs row 4 col 13 [Confidence | |B0|=16 | 18.3×3.05]
+DepCap,2604.15750,1,Dream-Base,GSM8K,1319,75.0,75.1,-0.1,1.8,0.95,True,True,aligned,row 17 col 4 [Confidence | DepGA-Block | 13.5×1.73] vs row 12 col 4 [Vanilla | |B0|=32 | 7.8×1.00]
+DepCap,2604.15750,1,Dream-Base,MATH500,500,41.0,41.0,0.0,3.48,1.82,True,True,aligned,row 5 col 10 [Confidence | |B0|=32 | 19.6×3.27] vs row 5 col 10 [Confidence | |B0|=32 | 19.6×3.27]
+DepCap,2604.15750,1,Dream-Base,MBPP,500,52.8,53.2,-0.4,2.35,1.36,True,True,aligned,row 19 col 10 [CAP-Decoding | DepGA-Block | 13.0×1.67] vs row 13 col 10 [Confidence | |B0|=16 | 13.7×1.76]
+DepCap,2604.15750,1,Dream-Base,HumanEval,164,50.6,55.5,-4.9,5.21,2.39,True,False,aligned,row 17 col 13 [Confidence | DepGA-Block | 13.5×1.73] vs row 13 col 13 [Confidence | |B0|=16 | 13.7×1.76]
+DepCap,2604.15750,1,LLaDA-1.5,GSM8K,1319,82.2,82.1,0.1,1.87,1.09,True,True,aligned,row 28 col 4 [CAP-Decoding | DepGA-Block | 20.1×3.59] vs row 25 col 4 [Confidence | AdaBlock | 17.8×3.18]
+DepCap,2604.15750,1,LLaDA-1.5,MATH500,500,42.2,40.0,2.2,2.8,1.96,True,False,aligned,row 12 col 7 [Vanilla | |B0|=32 | 7.8×1.00] vs row 7 col 7 [Confidence | AdaBlock | 18.4×3.07]
+DepCap,2604.15750,1,LLaDA-1.5,MBPP,500,40.6,40.2,0.4,3.18,1.73,True,True,aligned,row 9 col 10 [CAP-Decoding | |B0|=32 | 21.6×3.60] vs row 22 col 10 [Confidence | |B0|=16 | 17.5×3.12]
+DepCap,2604.15750,1,LLaDA-1.5,HumanEval,164,42.1,42.1,0.0,5.73,3.05,True,True,aligned,row 23 col 9 [Confidence | |B0|=32 | 18.9×3.38] vs row 23 col 9 [Confidence | |B0|=32 | 18.9×3.38]
+NI Sampling,2604.18471,2,LLaDA-Instruct,GSM8K,1319,77.18,77.33,-0.15,1.87,1.09,True,True,aligned,row 7 col 2 [NI Sampling] vs row 6 col 2 [Threshold]
+NI Sampling,2604.18471,2,LLaDA-Instruct,MATH,5000,31.67,31.68,-0.01,0.89,0.62,True,True,aligned,row 16 col 2 [NI Sampling] vs row 15 col 2 [Threshold]
+NI Sampling,2604.18471,2,LLaDA-Instruct,HumanEval,164,37.2,37.2,0.0,5.73,3.05,True,True,aligned,row 18 col 2 [Threshold] vs row 18 col 2 [Threshold]
+NI Sampling,2604.18471,2,LLaDA-Instruct,MBPP,500,37.4,38.0,-0.6,3.18,1.73,True,True,aligned,row 25 col 2 [NI Sampling] vs row 24 col 2 [Threshold]
+NI Sampling,2604.18471,2,LLaDA-1.5,GSM8K,1319,80.67,81.58,-0.91,1.87,1.09,True,True,aligned,row 7 col 5 [NI Sampling] vs row 6 col 5 [Threshold]
+NI Sampling,2604.18471,2,LLaDA-1.5,MATH,5000,32.98,33.18,-0.2,0.89,0.62,True,True,aligned,row 16 col 5 [NI Sampling] vs row 14 col 5 [MATH-256 | Full]
+NI Sampling,2604.18471,2,LLaDA-1.5,HumanEval,164,42.68,42.68,0.0,5.73,3.05,True,True,aligned,row 18 col 5 [Threshold] vs row 18 col 5 [Threshold]
+NI Sampling,2604.18471,2,LLaDA-1.5,MBPP,500,38.6,38.4,0.2,3.18,1.73,True,True,aligned,row 25 col 5 [NI Sampling] vs row 23 col 5 [MBPP-256 | Full]
+LEAP,2605.10980,2,LLaDA-Instruct,GSM8K,1319,78.0,78.8,-0.8,1.87,1.09,True,True,aligned,row 6 col 2 [LEAP] vs row 4 col 2 [KLASS]
+LEAP,2605.10980,2,LLaDA-Instruct,HumanEval,164,42.7,42.7,0.0,5.73,3.05,True,True,aligned,"row 7 col 2 [HumanEval
+(0-shot) | Baseline] vs row 7 col 2 [HumanEval
+(0-shot) | Baseline]"
+LEAP,2605.10980,2,LLaDA-Instruct,MBPP,500,37.0,40.2,-3.2,3.18,1.73,False,False,aligned,"row 12 col 2 [MBPP
+(3-shot) | Baseline] vs row 14 col 2 [KLASS]"
+LEAP,2605.10980,2,LLaDA-Instruct,MATH,5000,32.4,33.1,-0.7,0.89,0.62,True,False,aligned,row 21 col 2 [LEAP] vs row 20 col 2 [Conf-Based]
+LEAP,2605.10980,2,Dream-Instruct,GSM8K,1319,76.9,77.6,-0.7,1.8,0.95,True,True,aligned,row 6 col 6 [LEAP] vs row 5 col 6 [Conf-Based]
+LEAP,2605.10980,2,Dream-Instruct,HumanEval,164,54.3,55.5,-1.2,5.21,2.39,True,True,aligned,row 10 col 6 [Conf-Based] vs row 9 col 6 [KLASS]
+LEAP,2605.10980,2,Dream-Instruct,MBPP,500,53.0,59.6,-6.6,2.35,1.36,False,False,aligned,row 16 col 6 [LEAP] vs row 14 col 6 [KLASS]
+LEAP,2605.10980,2,Dream-Instruct,MATH,5000,40.0,42.1,-2.1,1.1,0.57,False,False,aligned,row 21 col 6 [LEAP] vs row 20 col 6 [Conf-Based]
+Suffix Anchoring,2605.28181,1,LLaDA-Instruct,GSM8K,1319,76.88,72.78,4.1,1.87,1.09,False,False,aligned,row 17 col 3 [LLaDA | Fully Non-AR | Ours] vs row 7 col 3 [LLaDA | Fast-dLLM]
+Suffix Anchoring,2605.28181,1,LLaDA-Instruct,MATH500,500,29.0,28.6,0.4,2.8,1.96,True,True,aligned,row 17 col 4 [LLaDA | Fully Non-AR | Ours] vs row 7 col 4 [LLaDA | Fast-dLLM]
+Suffix Anchoring,2605.28181,1,LLaDA-1.5,GSM8K,1319,75.59,75.51,0.08,1.87,1.09,True,True,aligned,row 29 col 3 [Fully Non-AR | Ours] vs row 19 col 3 [Fast-dLLM]
+Suffix Anchoring,2605.28181,1,LLaDA-1.5,MATH500,500,33.4,31.0,2.4,2.8,1.96,True,False,aligned,row 29 col 4 [Fully Non-AR | Ours] vs row 19 col 4 [Fast-dLLM]
+CLAD,2605.29607,1,LLaDA-Instruct,GSM8K,1319,77.79,78.32,-0.53,1.87,1.09,True,True,aligned,row 7 col 2 [CLAD (ours)] vs row 3 col 2 [Fast-dLLM]
+CLAD,2605.29607,1,LLaDA-Instruct,MATH,5000,31.92,32.8,-0.88,0.89,0.62,True,False,aligned,row 13 col 2 [CLAD (ours)] vs row 9 col 2 [Fast-dLLM]
+CLAD,2605.29607,1,LLaDA-Instruct,MBPP,500,30.2,32.0,-1.8,3.18,1.73,True,False,aligned,row 19 col 2 [CLAD (ours)] vs row 17 col 2 [DAPD]
+CLAD,2605.29607,1,LLaDA-Instruct,HumanEval,164,40.24,41.46,-1.22,5.73,3.05,True,True,aligned,row 20 col 2 [HumanEval (0-shot) | Vanilla] vs row 21 col 2 [Fast-dLLM]
+CLAD,2605.29607,1,Dream-Instruct,GSM8K,1319,73.69,75.89,-2.2,1.8,0.95,False,False,aligned,row 7 col 5 [CLAD (ours)] vs row 3 col 5 [Fast-dLLM]
+CLAD,2605.29607,1,Dream-Instruct,MATH,5000,37.34,38.12,-0.78,1.1,0.57,True,False,aligned,row 13 col 5 [CLAD (ours)] vs row 9 col 5 [Fast-dLLM]
+CLAD,2605.29607,1,Dream-Instruct,MBPP,500,54.0,56.2,-2.2,2.35,1.36,True,False,aligned,row 19 col 5 [CLAD (ours)] vs row 16 col 5 [KLASS]
+CLAD,2605.29607,1,Dream-Instruct,HumanEval,164,54.27,56.71,-2.44,5.21,2.39,True,False,aligned,row 22 col 5 [KLASS] vs row 21 col 5 [Fast-dLLM]
+AXON,2606.04236,1,LLaDA-1.5,HumanEval,164,44.51,43.29,1.22,5.73,3.05,True,True,aligned,row 8 col 1 [+ AXON] vs row 4 col 1 [Confidence]
+AXON,2606.04236,1,LLaDA-1.5,MBPP,500,39.2,38.8,0.4,3.18,1.73,True,True,aligned,row 5 col 4 [+ AXON] vs row 3 col 4 [Original]
+AXON,2606.04236,1,LLaDA-1.5,GSM8K,1319,81.5,80.82,0.68,1.87,1.09,True,True,aligned,row 5 col 7 [+ AXON] vs row 10 col 7 [DAWN]
+AXON,2606.04236,1,LLaDA-1.5,MATH,5000,33.24,33.38,-0.14,0.89,0.62,True,True,aligned,row 5 col 10 [+ AXON] vs row 4 col 10 [Confidence]
+AXON,2606.04236,1,LLaDA-Instruct,HumanEval,164,42.68,40.85,1.83,5.73,3.05,True,True,aligned,row 11 col 1 [+ AXON] vs row 15 col 1 [Confidence]
+AXON,2606.04236,1,LLaDA-Instruct,MBPP,500,32.4,30.8,1.6,3.18,1.73,True,True,aligned,row 22 col 4 [+ AXON] vs row 21 col 4 [DAWN]
+AXON,2606.04236,1,LLaDA-Instruct,GSM8K,1319,79.3,78.39,0.91,1.87,1.09,True,True,aligned,row 16 col 7 [+ AXON] vs row 15 col 7 [Confidence]
+AXON,2606.04236,1,LLaDA-Instruct,MATH,5000,32.76,32.98,-0.22,0.89,0.62,True,True,aligned,row 16 col 10 [+ AXON] vs row 15 col 10 [Confidence]
+AXON,2606.04236,1,Dream-Instruct,HumanEval,164,57.3,57.32,-0.02,5.21,2.39,True,True,aligned,row 27 col 1 [+ AXON] vs row 26 col 1 [Confidence]
+AXON,2606.04236,1,Dream-Instruct,MBPP,500,55.8,55.4,0.4,2.35,1.36,True,True,aligned,row 33 col 4 [+ AXON] vs row 27 col 4 [+ AXON]
+AXON,2606.04236,1,Dream-Instruct,GSM8K,1319,76.12,75.2,0.92,1.8,0.95,True,True,aligned,row 27 col 7 [+ AXON] vs row 26 col 7 [Confidence]
+AXON,2606.04236,1,Dream-Instruct,MATH,5000,38.5,38.24,0.26,1.1,0.57,True,True,aligned,row 27 col 10 [+ AXON] vs row 26 col 10 [Confidence]
+SSM,2608.23167,1,LLaDA-Instruct,GSM8K,1319,79.38,79.76,-0.38,1.87,1.09,True,True,aligned,row 7 col 7 [SSM+Par.] vs row 5 col 7 [DPad+Par.]
+SSM,2608.23167,1,LLaDA-Instruct,MATH,5000,32.04,33.54,-1.5,0.89,0.62,False,False,aligned,row 12 col 7 [SSM+Par.] vs row 10 col 7 [DPad+Par.]
+SSM,2608.23167,1,LLaDA-Instruct,HumanEval,164,48.17,46.34,1.83,5.73,3.05,True,True,aligned,row 17 col 7 [SSM+Par.] vs row 15 col 7 [DPad+Par.]
+SSM,2608.23167,1,LLaDA-Instruct,MBPP,500,45.2,42.4,2.8,3.18,1.73,True,False,aligned,row 22 col 7 [SSM+Par.] vs row 21 col 7 [Streaming+Par.]
+SSM,2608.23167,1,Dream-Base,GSM8K,1319,75.44,75.51,-0.07,1.8,0.95,True,True,aligned,row 7 col 14 [SSM+Par.] vs row 4 col 14 [Par.]
+SSM,2608.23167,1,Dream-Base,MATH,5000,34.48,35.36,-0.88,1.1,0.57,True,False,aligned,row 12 col 14 [SSM+Par.] vs row 9 col 14 [Par.]
+SSM,2608.23167,1,Dream-Base,HumanEval,164,53.04,53.04,0.0,5.21,2.39,True,True,aligned,row 14 col 14 [Par.] vs row 14 col 14 [Par.]
+SSM,2608.23167,1,Dream-Base,MBPP,500,55.6,56.2,-0.6,2.35,1.36,True,True,aligned,row 22 col 14 [SSM+Par.] vs row 19 col 14 [Par.]
+PACE,2609.26249,1,LLaDA-Instruct,GSM8K,1319,82.0,82.6,-0.6,1.87,1.09,True,True,aligned,row 2 col 5 [GSM8K (5-shot)] vs row 2 col 3 [GSM8K (5-shot)]
+PACE,2609.26249,1,LLaDA-Instruct,MATH500,500,34.0,34.2,-0.2,2.8,1.96,True,True,aligned,row 4 col 1 [MATH-500 (4-shot)] vs row 4 col 3 [MATH-500 (4-shot)]
+PACE,2609.26249,1,LLaDA-Instruct,HumanEval,164,49.39,44.51,4.88,5.73,3.05,True,False,aligned,row 6 col 5 [HumanEval (0-shot)] vs row 6 col 3 [HumanEval (0-shot)]
+PACE,2609.26249,1,LLaDA-Instruct,MBPP,500,41.6,37.8,3.8,3.18,1.73,False,False,aligned,row 8 col 5 [MBPP (3-shot)] vs row 8 col 4 [MBPP (3-shot)]
+PACE,2609.26249,1,Dream-Instruct,GSM8K,1319,80.06,80.14,-0.08,1.8,0.95,True,True,aligned,row 13 col 5 [GSM8K (5-shot)] vs row 13 col 4 [GSM8K (5-shot)]
+PACE,2609.26249,1,Dream-Instruct,MATH500,500,43.4,42.6,0.8,3.48,1.82,True,True,aligned,row 15 col 5 [MATH-500 (4-shot)] vs row 15 col 1 [MATH-500 (4-shot)]
+PACE,2609.26249,1,Dream-Instruct,HumanEval,164,61.0,59.76,1.24,5.21,2.39,True,True,aligned,row 17 col 5 [HumanEval (0-shot)] vs row 17 col 2 [HumanEval (0-shot)]
+PACE,2609.26249,1,Dream-Instruct,MBPP,500,56.0,56.2,-0.2,2.35,1.36,True,True,aligned,row 19 col 5 [MBPP (3-shot)] vs row 19 col 4 [MBPP (3-shot)]
+RPD,2609.36452,1,Dream-Instruct,HumanEval,164,60.98,60.37,0.61,5.21,2.39,True,True,aligned,"row 1 col 9 [Dream-7B
+Instruct | HumanEval | pass@1 ↑] vs row 1 col 4 [Dream-7B
+Instruct | HumanEval | pass@1 ↑]"
+RPD,2609.36452,1,Dream-Instruct,MBPP,500,58.4,58.2,0.2,2.35,1.36,True,True,aligned,row 4 col 9 [MBPP | pass@1 ↑] vs row 4 col 4 [MBPP | pass@1 ↑]
+RPD,2609.36452,1,Dream-Instruct,GSM8K,1319,81.8,81.73,0.07,1.8,0.95,True,True,aligned,row 7 col 9 [GSM8K | Acc. ↑] vs row 7 col 4 [GSM8K | Acc. ↑]
+RPD,2609.36452,1,Dream-Instruct,MATH500,500,45.8,46.0,-0.2,3.48,1.82,True,True,aligned,row 10 col 9 [MATH-500 | Acc. ↑] vs row 10 col 4 [MATH-500 | Acc. ↑]
+RPD,2609.36452,1,LLaDA-Instruct,HumanEval,164,43.9,43.9,0.0,5.73,3.05,True,True,aligned,"row 13 col 5 [LLaDA-8B
+Instruct | HumanEval | pass@1 ↑] vs row 13 col 5 [LLaDA-8B
+Instruct | HumanEval | pass@1 ↑]"
+RPD,2609.36452,1,LLaDA-Instruct,MBPP,500,40.6,40.2,0.4,3.18,1.73,True,True,aligned,row 16 col 9 [MBPP | pass@1 ↑] vs row 16 col 4 [MBPP | pass@1 ↑]
+RPD,2609.36452,1,LLaDA-Instruct,GSM8K,1319,78.85,79.15,-0.3,1.87,1.09,True,True,aligned,row 19 col 9 [GSM8K | Acc. ↑] vs row 19 col 5 [GSM8K | Acc. ↑]
+RPD,2609.36452,1,LLaDA-Instruct,MATH500,500,38.8,39.0,-0.2,2.8,1.96,True,True,aligned,row 22 col 9 [MATH-500 | Acc. ↑] vs row 22 col 5 [MATH-500 | Acc. ↑]
+DEMASK,2604.02560,1,Dream-7B,GSM8K,1319,82.8,82.0,0.8,1.8,0.95,True,True,aligned,row 8 col 2 [DEMASK (ours) | 47.5±0.4 (1.7×) | 82.8±1.0 (1.8×)] vs row 7 col 2 [KLASS | 45.7±0.4 (1.3×) | 82.0±1.1 (1.1×)]
+DEMASK,2604.02560,1,Dream-7B,HumanEval,164,54.9,55.5,-0.6,5.21,2.39,True,True,aligned,row 8 col 3 [DEMASK (ours) | 47.5±0.4 (1.7×) | 82.8±1.0 (1.8×)] vs row 5 col 3 [Token Order (1 tok) | 45.7±0.4 (1.3×) | 80.7±1.1 (1.1×)]
+DEMASK,2604.02560,1,Dream-7B,MBPP,500,57.6,58.2,-0.6,2.35,1.36,True,True,aligned,row 8 col 4 [DEMASK (ours) | 47.5±0.4 (1.7×) | 82.8±1.0 (1.8×)] vs row 7 col 4 [KLASS | 45.7±0.4 (1.3×) | 82.0±1.1 (1.1×)]
+KLASS,2511.05664,1,LLaDA-Instruct,MATH500,500,33.8,32.6,1.2,2.8,1.96,True,True,aligned,row 8 col 2 [KLASS (ours) | ✓] vs row 7 col 2 [KL divergence | ✓]
+KLASS,2511.05664,1,LLaDA-Instruct,GSM8K,1319,76.5,75.21,1.29,1.87,1.09,True,False,aligned,row 8 col 4 [KLASS (ours) | ✓] vs row 6 col 4 [Confidence | ✓]
+KLASS,2511.05664,1,LLaDA-Instruct,HumanEval,164,40.85,40.24,0.61,5.73,3.05,True,True,aligned,row 8 col 6 [KLASS (ours) | ✓] vs row 7 col 6 [KL divergence | ✓]
+KLASS,2511.05664,1,LLaDA-Instruct,MBPP,257,47.86,47.08,0.78,4.44,2.42,True,True,aligned,row 8 col 8 [KLASS (ours) | ✓] vs row 6 col 8 [Confidence | ✓]
+KLASS,2511.05664,1,Dream-Instruct,MATH500,500,43.2,41.8,1.4,3.48,1.82,True,True,aligned,row 15 col 2 [KLASS (ours) | ✓] vs row 13 col 2 [Confidence | ✓]
+KLASS,2511.05664,1,Dream-Instruct,GSM8K,1319,79.43,76.7,2.73,1.8,0.95,False,False,aligned,row 15 col 4 [KLASS (ours) | ✓] vs row 14 col 4 [KL divergence | ✓]
+KLASS,2511.05664,1,Dream-Instruct,HumanEval,164,59.35,59.35,0.0,5.21,2.39,True,True,aligned,row 14 col 6 [KL divergence | ✓] vs row 14 col 6 [KL divergence | ✓]
+KLASS,2511.05664,1,Dream-Instruct,MBPP,257,64.59,62.65,1.94,3.28,1.9,True,False,aligned,row 15 col 8 [KLASS (ours) | ✓] vs row 14 col 8 [KL divergence | ✓]
+Streaming-dLLM,2601.17917,1,Dream-Base,HumanEval,164,54.3,54.3,0.0,5.21,2.39,True,True,aligned,row 1 col 5 [HumanEval (0-shot)] vs row 1 col 5 [HumanEval (0-shot)]
+Streaming-dLLM,2601.17917,1,Dream-Base,GSM8K,1319,74.0,74.0,0.0,1.8,0.95,True,True,aligned,row 5 col 4 [GSM8K-CoT (5-shot)] vs row 5 col 4 [GSM8K-CoT (5-shot)]
+Streaming-dLLM,2601.17917,1,Dream-Base,MBPP,500,56.4,56.4,0.0,2.35,1.36,True,True,aligned,row 9 col 5 [MBPP (3-shot)] vs row 9 col 5 [MBPP (3-shot)]
+Streaming-dLLM,2601.17917,1,Dream-Base,MATH,5000,37.6,37.6,0.0,1.1,0.57,True,True,aligned,row 13 col 5 [MATH (4-shot)] vs row 13 col 5 [MATH (4-shot)]
+Streaming-dLLM,2601.17917,2,LLaDA-1.5,HumanEval,164,39.0,40.2,-1.2,5.73,3.05,True,True,aligned,row 1 col 6 [HumanEval (0-shot) | 43.9∗] vs row 1 col 3 [HumanEval (0-shot) | 43.9∗]
+Streaming-dLLM,2601.17917,2,LLaDA-1.5,GSM8K,1319,80.8,80.7,0.1,1.87,1.09,True,True,aligned,row 5 col 6 [GSM8K (5-shot) | 80.5∗] vs row 5 col 3 [GSM8K (5-shot) | 80.5∗]
+Streaming-dLLM,2601.17917,2,LLaDA-1.5,MBPP,500,37.8,38.2,-0.4,3.18,1.73,True,True,aligned,row 9 col 4 [MBPP (3-shot) | 38.0∗] vs row 9 col 3 [MBPP (3-shot) | 38.0∗]
+Streaming-dLLM,2601.17917,2,LLaDA-1.5,MATH,5000,33.7,32.6,1.1,0.89,0.62,False,False,aligned,row 13 col 6 [MATH (4-shot) | 32.7∗] vs row 13 col 5 [MATH (4-shot) | 32.7∗]
+C4,2607.28166,1,LLaDA-Instruct,GSM8K,100,64.0,72.0,-8.0,6.8,3.96,False,False,aligned,"row 3 col 2 [MMLU | Baseline] vs row 44 col 2 [WINO (Hong et al., 2026)]"
+C4,2607.28166,1,LLaDA-Instruct,MATH,100,33.0,35.0,-2.0,6.26,4.38,True,True,aligned,"row 52 col 2 [C4] vs row 51 col 2 [WINO (Hong et al., 2026)]"
+C4,2607.28166,1,LLaDA-Instruct,HumanEval,164,42.1,40.9,1.2,5.73,3.05,True,True,aligned,"row 81 col 2 [C4] vs row 79 col 2 [KLASS (Kim et al., 2025)]"
+C4,2607.28166,1,LLaDA-Instruct,MBPP,257,45.9,47.1,-1.2,4.44,2.42,True,True,aligned,"row 82 col 2 [MBPP | Baseline] vs row 87 col 2 [WINO (Hong et al., 2026)]"
+C4,2607.28166,1,Dream-Instruct,GSM8K,100,85.0,33.0,52.0,6.53,3.45,False,False,aligned,"row 12 col 2 [(block=16, 4 blocks) | SchED (Mohamed et al., 2026b] vs row 52 col 2 [C4]"
+C4,2607.28166,1,Dream-Instruct,MATH,100,42.0,33.0,9.0,7.79,4.06,False,False,aligned,"row 46 col 7 [MATH | Baseline] vs row 43 col 7 [KLASS (Kim et al., 2025)]"
+C4,2607.28166,1,Dream-Instruct,HumanEval,164,43.3,25.6,17.7,5.21,2.39,False,False,aligned,"row 77 col 7 [(block=32, 12 blocks) | SchED (Mohamed et al., 2026b] vs row 79 col 7 [KLASS (Kim et al., 2025)]"
+C4,2607.28166,1,Dream-Instruct,MBPP,257,56.0,53.0,3.0,3.28,1.9,True,False,aligned,"row 27 col 8 [SlowFast (Wei et al., 2026)] vs row 12 col 8 [(block=16, 4 blocks) | SchED (Mohamed et al., 2026b]"
+Soft tokens,2609.37391,2,LLaDA-Instruct,GSM8K,1319,73.24,72.33,0.91,1.87,1.09,True,True,aligned,row 10 col 2 [LLaDA | Ours] vs row 9 col 2 [LLaDA | Euclidean]
+Soft tokens,2609.37391,2,LLaDA-Instruct,MATH500,500,23.6,24.4,-0.8,2.8,1.96,True,True,aligned,row 10 col 5 [LLaDA | Ours] vs row 8 col 5 [LLaDA | Vanilla]
+Soft tokens,2609.37391,2,LLaDA-Instruct,HumanEval,164,45.12,41.47,3.65,5.73,3.05,True,False,aligned,row 10 col 8 [LLaDA | Ours] vs row 9 col 8 [LLaDA | Euclidean]
+Soft tokens,2609.37391,2,LLaDA-Instruct,MBPP,500,36.2,34.6,1.6,3.18,1.73,True,True,aligned,row 10 col 11 [LLaDA | Ours] vs row 9 col 11 [LLaDA | Euclidean]
+Soft tokens,2609.37391,2,LLaDA-1.5,GSM8K,1319,71.8,72.25,-0.45,1.87,1.09,True,True,aligned,row 7 col 2 [Ours] vs row 5 col 2 [LLaDA-1.5 | Vanilla]
+Soft tokens,2609.37391,2,LLaDA-1.5,MATH500,500,24.0,21.0,3.0,2.8,1.96,False,False,aligned,row 7 col 5 [Ours] vs row 6 col 5 [Euclidean]
+Soft tokens,2609.37391,2,LLaDA-1.5,HumanEval,164,43.9,39.02,4.88,5.73,3.05,True,False,aligned,row 7 col 8 [Ours] vs row 6 col 8 [Euclidean]
+Soft tokens,2609.37391,2,LLaDA-1.5,MBPP,500,35.8,35.0,0.8,3.18,1.73,True,True,aligned,row 7 col 11 [Ours] vs row 6 col 11 [Euclidean]
+Soft tokens,2609.37391,2,Dream-7B,GSM8K,1319,78.17,77.03,1.14,1.8,0.95,True,False,aligned,row 13 col 2 [Dream | Ours] vs row 12 col 2 [Dream | Euclidean]
+Soft tokens,2609.37391,2,Dream-7B,MATH500,500,22.4,21.8,0.6,3.48,1.82,True,True,aligned,row 13 col 5 [Dream | Ours] vs row 12 col 5 [Dream | Euclidean]
+Soft tokens,2609.37391,2,Dream-7B,HumanEval,164,50.61,46.34,4.27,5.21,2.39,True,False,aligned,row 13 col 8 [Dream | Ours] vs row 12 col 8 [Dream | Euclidean]
+Soft tokens,2609.37391,2,Dream-7B,MBPP,500,47.0,45.0,2.0,2.35,1.36,True,False,aligned,row 13 col 11 [Dream | Ours] vs row 12 col 11 [Dream | Euclidean]
+CAPDEC,2612.08309,5,LLaDA-8B,HumanEval,164,31.0,18.0,13.0,5.73,3.05,False,False,missing number,
+CAPDEC,2612.08309,5,DreamCoder-7B,HumanEval,164,59.0,39.0,20.0,5.21,2.39,False,False,missing number,
+LoPA,2512.16229,1,Dream-7B,MBPP,500,54.8,55.6,-0.8,2.35,1.36,True,True,aligned,row 4 col 3 [Dream | LoPA] vs row 3 col 3 [Fast-dLLM]
+LoPA,2512.16229,1,Dream-7B,MATH,5000,37.0,37.6,-0.6,1.1,0.57,True,False,aligned,row 4 col 5 [Dream | LoPA] vs row 3 col 5 [Fast-dLLM]
+LoPA,2512.16229,1,Dream-7B,HumanEval,164,53.0,55.5,-2.5,5.21,2.39,True,False,aligned,row 4 col 7 [Dream | LoPA] vs row 2 col 7 [Vanilla]
+LoPA,2512.16229,1,Dream-7B,GSM8K,1319,73.3,72.6,0.7,1.8,0.95,True,True,aligned,row 4 col 9 [Dream | LoPA] vs row 2 col 9 [Vanilla]
+DPad,2508.14148,1,LLaDA-Instruct,GSM8K,1319,79.76,78.54,1.22,1.87,1.09,True,False,aligned,row 6 col 7 [+Parallel+DPad] vs row 4 col 7 [+DPad]
+DPad,2508.14148,1,LLaDA-Instruct,MATH,5000,33.42,33.4,0.02,0.89,0.62,True,True,aligned,row 8 col 7 [+DPad] vs row 9 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,1,LLaDA-Instruct,HumanEval,164,47.56,43.29,4.27,5.73,3.05,True,False,aligned,row 12 col 7 [+DPad] vs row 13 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,1,LLaDA-Instruct,MBPP,500,40.4,15.0,25.4,3.18,1.73,False,False,aligned,"row 16 col 7 [+DPad] vs row 15 col 7 [MBPP
+
+3-shot | Vanilla]"
+DPad,2508.14148,2,LLaDA-1.5,GSM8K,1319,80.89,80.82,0.07,1.87,1.09,True,True,aligned,row 6 col 7 [+Parallel+DPad] vs row 5 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,2,LLaDA-1.5,MATH,5000,34.08,33.6,0.48,0.89,0.62,True,True,aligned,row 8 col 7 [+DPad] vs row 9 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,2,LLaDA-1.5,HumanEval,164,44.51,39.63,4.88,5.73,3.05,True,False,aligned,row 12 col 7 [+DPad] vs row 13 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,2,LLaDA-1.5,MBPP,500,41.6,38.6,3.0,3.18,1.73,True,False,aligned,row 18 col 7 [+Parallel+DPad] vs row 17 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,3,Dream-Base,GSM8K,1319,75.28,75.51,-0.23,1.8,0.95,True,True,aligned,row 4 col 7 [+DPad] vs row 5 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,3,Dream-Base,MATH,5000,34.44,35.12,-0.68,1.1,0.57,True,False,aligned,row 10 col 7 [+Parallel+DPad] vs row 9 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,3,Dream-Base,HumanEval,164,52.44,53.05,-0.61,5.21,2.39,True,True,aligned,row 14 col 7 [+Parallel+DPad] vs row 13 col 7 [+Parallel (Fast-dLLM)]
+DPad,2508.14148,3,Dream-Base,MBPP,500,54.8,55.4,-0.6,2.35,1.36,True,True,aligned,row 18 col 7 [+Parallel+DPad] vs row 17 col 7 [+Parallel (Fast-dLLM)]
+SlowFast,2506.10848,1,LLaDA-8B,GSM8K,1319,69.59,69.6,-0.01,1.87,1.09,True,True,aligned,row 5 col 4 [+ SlowFast] vs row 4 col 4 [+ Fast-dLLM (Parallel)]
+SlowFast,2506.10848,1,LLaDA-8B,MATH,5000,29.64,30.52,-0.88,0.89,0.62,True,False,aligned,row 11 col 4 [Math | + SlowFast] vs row 10 col 4 [Math | + Fast-dLLM (Parallel)]
+SlowFast,2506.10848,1,LLaDA-8B,MBPP,500,41.0,40.8,0.2,3.18,1.73,True,True,aligned,row 25 col 4 [MBPP | + SlowFast] vs row 23 col 4 [MBPP | LLaDA]
+SlowFast,2506.10848,1,LLaDA-8B,HumanEval,164,33.54,32.32,1.22,5.73,3.05,True,True,aligned,row 28 col 4 [+ SlowFast] vs row 27 col 4 [HumanEval | + Fast-dLLM (Parallel)]
+SlowFast,2506.10848,1,Dream-7B,GSM8K,1319,76.5,73.09,3.41,1.8,0.95,False,False,aligned,row 5 col 8 [+ SlowFast] vs row 4 col 8 [+ Fast-dLLM (Parallel)]
+SlowFast,2506.10848,1,Dream-7B,MATH,5000,38.24,34.14,4.1,1.1,0.57,False,False,aligned,row 11 col 8 [Math | + SlowFast] vs row 10 col 8 [Math | + Fast-dLLM (Parallel)]
+SlowFast,2506.10848,1,Dream-7B,MBPP,500,54.6,49.4,5.2,2.35,1.36,False,False,aligned,row 25 col 8 [MBPP | + SlowFast] vs row 24 col 8 [MBPP | + Fast-dLLM (Parallel)]
+SlowFast,2506.10848,1,Dream-7B,HumanEval,164,35.36,32.92,2.44,5.21,2.39,True,False,aligned,row 28 col 8 [+ SlowFast] vs row 27 col 8 [HumanEval | + Fast-dLLM (Parallel)]
+CreditDecoding,2510.06133,1,LLaDA-Instruct,HumanEval,164,36.59,34.15,2.44,5.73,3.05,True,True,aligned,"row 10 col 3 [HumanEval
+S​C​O​R​ET​P​F] vs row 10 col 2 [HumanEval
+S​C​O​R​ET​P​F]"
+CreditDecoding,2510.06133,1,LLaDA-Instruct,GSM8K,1319,77.18,78.47,-1.29,1.87,1.09,True,False,aligned,"row 14 col 3 [GSM8K
+S​C​O​R​ET​P​F] vs row 14 col 2 [GSM8K
+S​C​O​R​ET​P​F]"
+CreditDecoding,2510.06133,1,LLaDA-Instruct,MATH,5000,37.24,37.04,0.2,0.89,0.62,True,True,aligned,"row 16 col 3 [MATH
+S​C​O​R​ET​P​F] vs row 16 col 2 [MATH
+S​C​O​R​ET​P​F]"
+CreditDecoding,2510.06133,1,LLaDA-MoE,HumanEval,164,51.22,51.22,0.0,5.73,3.05,True,True,aligned,"row 10 col 4 [HumanEval
+S​C​O​R​ET​P​F] vs row 10 col 4 [HumanEval
+S​C​O​R​ET​P​F]"
+CreditDecoding,2510.06133,1,LLaDA-MoE,GSM8K,1319,74.98,74.45,0.53,1.87,1.09,True,True,aligned,"row 14 col 6 [GSM8K
+S​C​O​R​ET​P​F] vs row 14 col 5 [GSM8K
+S​C​O​R​ET​P​F]"
+CreditDecoding,2510.06133,1,LLaDA-MoE,MATH,5000,36.28,35.84,0.44,0.89,0.62,True,True,aligned,"row 16 col 6 [MATH
+S​C​O​R​ET​P​F] vs row 16 col 5 [MATH
+S​C​O​R​ET​P​F]"
+FreeDave,2510.00294,2,LLaDA-Instruct,MATH500,500,36.8,37.4,-0.6,2.8,1.96,True,True,aligned,"row 2 col 2 [Static FreeDave (Ours)] vs row 1 col 2 [MATH500
+
+(4-shot) | Static]"
+FreeDave,2510.00294,2,LLaDA-Instruct,GSM8K,1319,78.62,78.85,-0.23,1.87,1.09,True,True,aligned,row 6 col 2 [Static FreeDave (Ours)] vs row 7 col 2 [Threshold]
+FreeDave,2510.00294,2,LLaDA-Instruct,MBPP,500,36.2,36.0,0.2,3.18,1.73,True,True,aligned,"row 10 col 2 [Static FreeDave (Ours)] vs row 9 col 2 [MBPP
+
+(3-shot) | Static]"
+FreeDave,2510.00294,2,LLaDA-Instruct,HumanEval,164,35.98,35.98,0.0,5.73,3.05,True,True,aligned,"row 13 col 2 [HumanEval
+
+(0-shot) | Static] vs row 13 col 2 [HumanEval
+
+(0-shot) | Static]"
+FreeDave,2510.00294,3,Dream-Instruct,MATH500,500,46.4,44.6,1.8,3.48,1.82,True,True,aligned,row 4 col 2 [Threshold FreeDave (Ours)] vs row 3 col 2 [Threshold]
+FreeDave,2510.00294,3,Dream-Instruct,GSM8K,1319,79.23,79.83,-0.6,1.8,0.95,True,True,aligned,row 6 col 2 [Static FreeDave (Ours)] vs row 7 col 2 [Threshold]
+FreeDave,2510.00294,3,Dream-Instruct,MBPP,500,54.0,53.0,1.0,2.35,1.36,True,True,aligned,row 12 col 2 [Threshold FreeDave (Ours)] vs row 11 col 2 [Threshold]
+FreeDave,2510.00294,3,Dream-Instruct,HumanEval,164,56.1,54.88,1.22,5.21,2.39,True,True,aligned,"row 14 col 2 [Static FreeDave (Ours)] vs row 13 col 2 [HumanEval
+
+(0-shot) | Static]"
+DiCo,2602.23792,1,LLaDA-Instruct,GSM8K,1319,75.21,72.86,2.35,1.87,1.09,False,False,aligned,"row 5 col 4 [DiCo (ours)] vs row 4 col 4 [Fast-dLLM (Wu et al., 2025b)]"
+DiCo,2602.23792,1,LLaDA-Instruct,MATH500,500,38.0,37.0,1.0,2.8,1.96,True,True,aligned,"row 8 col 4 [DiCo (ours)] vs row 6 col 4 [Math-500
+
+4-shot | Vanilla (baseline)]"
+DiCo,2602.23792,1,LLaDA-Instruct,MBPP,500,31.4,28.0,3.4,3.18,1.73,False,False,not aligned,
+DiCo,2602.23792,1,LLaDA-Instruct,HumanEval,164,37.2,26.83,10.37,5.73,3.05,False,False,aligned,"row 14 col 4 [DiCo (ours)] vs row 13 col 4 [Fast-dLLM (Wu et al., 2025b)]"
+DiCo,2602.23792,1,Dream-Instruct,GSM8K,1319,63.38,50.8,12.58,1.8,0.95,False,False,aligned,"row 5 col 6 [DiCo (ours)] vs row 4 col 6 [Fast-dLLM (Wu et al., 2025b)]"
+DiCo,2602.23792,1,Dream-Instruct,MATH500,500,36.4,22.0,14.4,3.48,1.82,False,False,aligned,"row 8 col 8 [DiCo (ours)] vs row 7 col 8 [Fast-dLLM (Wu et al., 2025b)]"
+DiCo,2602.23792,1,Dream-Instruct,MBPP,500,54.8,33.8,21.0,2.35,1.36,False,False,not aligned,
+DiCo,2602.23792,1,Dream-Instruct,HumanEval,164,23.17,17.07,6.1,5.21,2.39,False,False,not aligned,
+DAPD,2603.12996,3,LLaDA,HumanEval,164,37.2,37.8,-0.6,5.73,3.05,True,True,aligned,row 3 col 1 [Fast-dLLM] vs row 5 col 1 [KLASS]
+DAPD,2603.12996,3,LLaDA,MBPP,500,40.4,26.0,14.4,3.18,1.73,False,False,aligned,row 6 col 3 [DAPD-Staged] vs row 5 col 3 [KLASS]
+DAPD,2603.12996,3,LLaDA,GSM8K,1319,71.7,76.8,-5.1,1.87,1.09,False,False,aligned,row 6 col 5 [DAPD-Staged] vs row 3 col 5 [Fast-dLLM]
+DAPD,2603.12996,3,LLaDA,MATH500,500,29.0,28.2,0.8,2.8,1.96,True,True,aligned,row 6 col 7 [DAPD-Staged] vs row 4 col 7 [EB-Sampler]
+DAPD,2603.12996,3,Dream,HumanEval,164,43.3,59.8,-16.5,5.21,2.39,False,False,aligned,row 9 col 1 [Fast-dLLM] vs row 11 col 1 [KLASS]
+DAPD,2603.12996,3,Dream,MBPP,500,48.2,34.4,13.8,2.35,1.36,False,False,aligned,row 13 col 3 [DAPD-Direct] vs row 11 col 3 [KLASS]
+DAPD,2603.12996,3,Dream,GSM8K,1319,59.4,47.7,11.7,1.8,0.95,False,False,aligned,row 13 col 5 [DAPD-Direct] vs row 9 col 5 [Fast-dLLM]
+DAPD,2603.12996,3,Dream,MATH500,500,26.4,17.5,8.9,3.48,1.82,False,False,aligned,row 5 col 7 [KLASS] vs row 9 col 7 [Fast-dLLM]
+DAWN,2602.06953,1,LLaDA-8B-Instruct,GSM8K,1319,77.94,78.39,-0.45,1.87,1.09,True,True,aligned,row 3 col 1 [Vanilla] vs row 4 col 1 [Confidence]
+DAWN,2602.06953,1,LLaDA-8B-Instruct,MATH,5000,32.36,32.98,-0.62,0.89,0.62,True,False,aligned,row 7 col 4 [DAWN] vs row 4 col 4 [Confidence]
+DAWN,2602.06953,1,LLaDA-8B-Instruct,HumanEval,164,40.24,40.85,-0.61,5.73,3.05,True,True,aligned,row 3 col 7 [Vanilla] vs row 4 col 7 [Confidence]
+DAWN,2602.06953,1,LLaDA-8B-Instruct,MBPP,500,30.8,30.8,0.0,3.18,1.73,True,True,aligned,row 6 col 10 [LocalLeap] vs row 6 col 10 [LocalLeap]
+DAWN,2602.06953,1,LLaDA-1.5,GSM8K,1319,80.82,80.74,0.08,1.87,1.09,True,True,aligned,row 13 col 1 [DAWN] vs row 10 col 1 [Confidence]
+DAWN,2602.06953,1,LLaDA-1.5,MATH,5000,31.8,33.38,-1.58,0.89,0.62,False,False,aligned,row 11 col 4 [KLASS] vs row 10 col 4 [Confidence]
+DAWN,2602.06953,1,LLaDA-1.5,HumanEval,164,42.07,42.68,-0.61,5.73,3.05,True,True,aligned,row 12 col 7 [LocalLeap] vs row 10 col 7 [Confidence]
+DAWN,2602.06953,1,LLaDA-1.5,MBPP,500,37.6,39.2,-1.6,3.18,1.73,True,True,aligned,row 13 col 10 [DAWN] vs row 12 col 10 [LocalLeap]
+DAWN,2602.06953,1,Dream-v0-Base-7B,GSM8K,1319,73.54,73.84,-0.3,1.8,0.95,True,True,aligned,row 19 col 1 [DAWN] vs row 16 col 1 [Confidence]
+DAWN,2602.06953,1,Dream-v0-Base-7B,MATH,5000,34.0,34.48,-0.48,1.1,0.57,True,True,aligned,row 19 col 4 [DAWN] vs row 18 col 4 [LocalLeap]
+DAWN,2602.06953,1,Dream-v0-Base-7B,HumanEval,164,39.63,42.68,-3.05,5.21,2.39,True,False,aligned,row 6 col 7 [LocalLeap] vs row 10 col 7 [Confidence]
+DAWN,2602.06953,1,Dream-v0-Base-7B,MBPP,500,53.2,55.8,-2.6,2.35,1.36,False,False,aligned,row 19 col 10 [DAWN] vs row 17 col 10 [KLASS]
+DAWN,2602.06953,1,Dream-v0-Instruct-7B,GSM8K,1319,73.16,75.2,-2.04,1.8,0.95,False,False,aligned,row 25 col 1 [DAWN] vs row 22 col 1 [Confidence]
+DAWN,2602.06953,1,Dream-v0-Instruct-7B,MATH,5000,38.22,38.24,-0.02,1.1,0.57,True,True,aligned,row 25 col 4 [DAWN] vs row 22 col 4 [Confidence]
+DAWN,2602.06953,1,Dream-v0-Instruct-7B,HumanEval,164,54.88,57.32,-2.44,5.21,2.39,True,False,aligned,row 23 col 7 [KLASS] vs row 22 col 7 [Confidence]
+DAWN,2602.06953,1,Dream-v0-Instruct-7B,MBPP,500,55.8,56.8,-1.0,2.35,1.36,True,True,aligned,row 17 col 10 [KLASS] vs row 23 col 10 [KLASS]

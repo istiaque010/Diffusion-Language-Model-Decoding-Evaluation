@@ -1,0 +1,1 @@
+{"model": ["Dream-org/Dream-v0-Instruct-7B", "05334cb9faaf763692dcf9d8737c642be2b2a6ae"], "gpu": "NVIDIA A40", "torch": "2.5.1+cu121", "eos": [151643, 151645], "resumed_from": 0, "batch": 1, "dtype": "bf16"}

@@ -1,0 +1,9 @@
+# Decoding and grading (Linux, NVIDIA GPU). Install PyTorch first:
+#   main study: pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+transformers==4.48.1
+accelerate==1.4.0
+datasets==3.3.2
+numpy==2.1.2
+math-verify==0.8.0
+latex2sympy2_extended==1.10.2
+antlr4-python3-runtime==4.11.0

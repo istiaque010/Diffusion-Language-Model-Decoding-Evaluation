@@ -1,0 +1,144 @@
+{
+ "dream fd-dapd": {
+  "gap_floor_n500": [
+   2.53,
+   2.54,
+   2.49
+  ],
+  "disagree_same_batch": [
+   17.54,
+   17.88,
+   18.66
+  ]
+ },
+ "dream fd-dawn": {
+  "gap_floor_n500": [
+   1.43,
+   1.54,
+   1.41
+  ],
+  "disagree_same_batch": [
+   3.87,
+   4.39,
+   4.73
+  ]
+ },
+ "dream dapd-dawn": {
+  "gap_floor_n500": [
+   2.67,
+   2.73,
+   2.55
+  ],
+  "disagree_same_batch": [
+   18.14,
+   17.63,
+   18.92
+  ]
+ },
+ "dream same decoder across batch": {
+  "fd": [
+   6.53,
+   5.5,
+   5.67
+  ],
+  "dapd": [
+   10.49,
+   11.09,
+   9.2
+  ],
+  "dawn": [
+   7.39,
+   7.57,
+   6.53
+  ]
+ },
+ "llada fd-dapd": {
+  "gap_floor_n500": [
+   2.16,
+   2.53,
+   2.43
+  ],
+  "disagree_same_batch": [
+   16.34,
+   16.42,
+   16.34
+  ]
+ },
+ "llada fd-dawn": {
+  "gap_floor_n500": [
+   1.53,
+   1.76,
+   1.77
+  ],
+  "disagree_same_batch": [
+   8.77,
+   8.86,
+   9.46
+  ]
+ },
+ "llada dapd-dawn": {
+  "gap_floor_n500": [
+   2.31,
+   2.62,
+   2.49
+  ],
+  "disagree_same_batch": [
+   16.85,
+   16.51,
+   16.17
+  ]
+ },
+ "llada same decoder across batch": {
+  "fd": [
+   3.1,
+   4.64,
+   4.47
+  ],
+  "dapd": [
+   8.68,
+   12.04,
+   9.89
+  ],
+  "dawn": [
+   5.07,
+   6.71,
+   6.28
+  ]
+ },
+ "early gaps, direct gap noise, max": {
+  "all": [
+   12,
+   26
+  ],
+  "DAPD": [
+   2,
+   10
+  ],
+  "direct": [
+   9,
+   18
+  ],
+  "DAWN": [
+   10,
+   16
+  ]
+ },
+ "early gaps, direct gap noise, mean": {
+  "all": [
+   12,
+   26
+  ],
+  "DAPD": [
+   2,
+   10
+  ],
+  "direct": [
+   9,
+   18
+  ],
+  "DAWN": [
+   10,
+   16
+  ]
+ }
+}

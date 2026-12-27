@@ -1,0 +1,5 @@
+# Analysis, figures, tables and tests (CPU, Python 3.12)
+numpy==2.5.4
+matplotlib==3.11.2
+torch==2.14.1      # only for the decoder tests
+pytest==9.1.1

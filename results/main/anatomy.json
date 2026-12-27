@@ -1,0 +1,364 @@
+{
+ "dream": {
+  "fd": {
+   "text_differs": 56.7,
+   "flip_given_differs": 10.4,
+   "flip_given_same": 0.0,
+   "first_diff_pos_median": 55.0,
+   "first_diff_rel_quartiles": [
+    0.1,
+    0.3,
+    0.61
+   ],
+   "flip_by_calls_tercile": [
+    2.9,
+    7.2,
+    7.6
+   ],
+   "differs_by_calls_tercile": [
+    35.2,
+    57.9,
+    76.4
+   ],
+   "calls_cut": [
+    75.5,
+    108.0
+   ],
+   "flip_trunc_vs_not": [
+    0.0,
+    5.9,
+    0.2
+   ]
+  },
+  "dapd": {
+   "text_differs": 73.5,
+   "flip_given_differs": 14.0,
+   "flip_given_same": 0.0,
+   "first_diff_pos_median": 43.0,
+   "first_diff_rel_quartiles": [
+    0.06,
+    0.24,
+    0.59
+   ],
+   "flip_by_calls_tercile": [
+    3.9,
+    11.5,
+    15.4
+   ],
+   "differs_by_calls_tercile": [
+    46.5,
+    81.8,
+    92.2
+   ],
+   "calls_cut": [
+    68.5,
+    101.5
+   ],
+   "flip_trunc_vs_not": [
+    33.3,
+    10.2,
+    0.2
+   ]
+  },
+  "dawn": {
+   "text_differs": 59.1,
+   "flip_given_differs": 12.1,
+   "flip_given_same": 0.0,
+   "first_diff_pos_median": 56.0,
+   "first_diff_rel_quartiles": [
+    0.1,
+    0.31,
+    0.6
+   ],
+   "flip_by_calls_tercile": [
+    4.4,
+    7.9,
+    9.1
+   ],
+   "differs_by_calls_tercile": [
+    37.4,
+    61.9,
+    77.6
+   ],
+   "calls_cut": [
+    62.0,
+    89.0
+   ],
+   "flip_trunc_vs_not": [
+    22.2,
+    7.1,
+    0.3
+   ]
+  },
+  "co_flip": {
+   "fd-dapd": {
+    "both": 35,
+    "expected_if_independent": 15.9
+   },
+   "fd-dawn": {
+    "both": 78,
+    "expected_if_independent": 11.1
+   },
+   "dapd-dawn": {
+    "both": 43,
+    "expected_if_independent": 19.2
+   }
+  },
+  "flips_in_any_decoder": 23.6,
+  "planning": {
+   "fd-dapd": {
+    "numerical_var": 0.0825,
+    "total_var": 0.1794,
+    "numerical_share_of_total": 0.46,
+    "n_numerical": {
+     "1pt,k=1": 3172,
+     "1pt,k=2": 1586,
+     "1pt,k=3": 1058,
+     "2pt,k=1": 793,
+     "2pt,k=2": 397,
+     "2pt,k=3": 265,
+     "3pt,k=1": 353,
+     "3pt,k=2": 177,
+     "3pt,k=3": 118
+    },
+    "n_total": {
+     "1pt,k=1": 6894,
+     "1pt,k=3": 4779,
+     "2pt,k=1": 1724,
+     "2pt,k=3": 1195,
+     "3pt,k=1": 766,
+     "3pt,k=3": 531
+    }
+   },
+   "fd-dawn": {
+    "numerical_var": 0.0278,
+    "total_var": 0.0431,
+    "numerical_share_of_total": 0.64,
+    "n_numerical": {
+     "1pt,k=1": 1069,
+     "1pt,k=2": 535,
+     "1pt,k=3": 357,
+     "2pt,k=1": 268,
+     "2pt,k=2": 134,
+     "2pt,k=3": 90,
+     "3pt,k=1": 119,
+     "3pt,k=2": 60,
+     "3pt,k=3": 40
+    },
+    "n_total": {
+     "1pt,k=1": 1658,
+     "1pt,k=3": 946,
+     "2pt,k=1": 415,
+     "2pt,k=3": 237,
+     "3pt,k=1": 185,
+     "3pt,k=3": 106
+    }
+   },
+   "dapd-dawn": {
+    "numerical_var": 0.0914,
+    "total_var": 0.182,
+    "numerical_share_of_total": 0.5,
+    "n_numerical": {
+     "1pt,k=1": 3513,
+     "1pt,k=2": 1757,
+     "1pt,k=3": 1171,
+     "2pt,k=1": 879,
+     "2pt,k=2": 440,
+     "2pt,k=3": 293,
+     "3pt,k=1": 391,
+     "3pt,k=2": 196,
+     "3pt,k=3": 131
+    },
+    "n_total": {
+     "1pt,k=1": 6992,
+     "1pt,k=3": 4650,
+     "2pt,k=1": 1748,
+     "2pt,k=3": 1163,
+     "3pt,k=1": 777,
+     "3pt,k=3": 517
+    }
+   }
+  }
+ },
+ "llada": {
+  "fd": {
+   "text_differs": 46.6,
+   "flip_given_differs": 8.7,
+   "flip_given_same": 0.0,
+   "first_diff_pos_median": 81.0,
+   "first_diff_rel_quartiles": [
+    0.12,
+    0.32,
+    0.71
+   ],
+   "flip_by_calls_tercile": [
+    4.0,
+    4.4,
+    3.8
+   ],
+   "differs_by_calls_tercile": [
+    32.0,
+    47.0,
+    60.6
+   ],
+   "calls_cut": [
+    76.33333333333326,
+    99.5
+   ],
+   "flip_trunc_vs_not": [
+    NaN,
+    4.1,
+    0.0
+   ]
+  },
+  "dapd": {
+   "text_differs": 80.1,
+   "flip_given_differs": 12.7,
+   "flip_given_same": 0.0,
+   "first_diff_pos_median": 50.0,
+   "first_diff_rel_quartiles": [
+    0.07,
+    0.2,
+    0.56
+   ],
+   "flip_by_calls_tercile": [
+    11.7,
+    13.0,
+    6.1
+   ],
+   "differs_by_calls_tercile": [
+    76.2,
+    80.8,
+    83.2
+   ],
+   "calls_cut": [
+    61.0,
+    80.0
+   ],
+   "flip_trunc_vs_not": [
+    NaN,
+    10.2,
+    0.0
+   ]
+  },
+  "dawn": {
+   "text_differs": 54.3,
+   "flip_given_differs": 11.1,
+   "flip_given_same": 0.0,
+   "first_diff_pos_median": 80.0,
+   "first_diff_rel_quartiles": [
+    0.13,
+    0.32,
+    0.72
+   ],
+   "flip_by_calls_tercile": [
+    5.6,
+    6.4,
+    6.0
+   ],
+   "differs_by_calls_tercile": [
+    42.1,
+    57.1,
+    63.4
+   ],
+   "calls_cut": [
+    53.0,
+    72.0
+   ],
+   "flip_trunc_vs_not": [
+    NaN,
+    6.0,
+    0.0
+   ]
+  },
+  "co_flip": {
+   "fd-dapd": {
+    "both": 23,
+    "expected_if_independent": 10.9
+   },
+   "fd-dawn": {
+    "both": 34,
+    "expected_if_independent": 6.4
+   },
+   "dapd-dawn": {
+    "both": 34,
+    "expected_if_independent": 16.1
+   }
+  },
+  "flips_in_any_decoder": 23.3,
+  "planning": {
+   "fd-dapd": {
+    "numerical_var": 0.0737,
+    "total_var": 0.1633,
+    "numerical_share_of_total": 0.45,
+    "n_numerical": {
+     "1pt,k=1": 2830,
+     "1pt,k=2": 1415,
+     "1pt,k=3": 944,
+     "2pt,k=1": 708,
+     "2pt,k=2": 354,
+     "2pt,k=3": 236,
+     "3pt,k=1": 315,
+     "3pt,k=2": 158,
+     "3pt,k=3": 105
+    },
+    "n_total": {
+     "1pt,k=1": 6272,
+     "1pt,k=3": 4385,
+     "2pt,k=1": 1568,
+     "2pt,k=3": 1097,
+     "3pt,k=1": 697,
+     "3pt,k=3": 488
+    }
+   },
+   "fd-dawn": {
+    "numerical_var": 0.0373,
+    "total_var": 0.09,
+    "numerical_share_of_total": 0.41,
+    "n_numerical": {
+     "1pt,k=1": 1432,
+     "1pt,k=2": 716,
+     "1pt,k=3": 478,
+     "2pt,k=1": 358,
+     "2pt,k=2": 179,
+     "2pt,k=3": 120,
+     "3pt,k=1": 160,
+     "3pt,k=2": 80,
+     "3pt,k=3": 54
+    },
+    "n_total": {
+     "1pt,k=1": 3458,
+     "1pt,k=3": 2504,
+     "2pt,k=1": 865,
+     "2pt,k=3": 626,
+     "3pt,k=1": 385,
+     "3pt,k=3": 279
+    }
+   },
+   "dapd-dawn": {
+    "numerical_var": 0.08,
+    "total_var": 0.1651,
+    "numerical_share_of_total": 0.48,
+    "n_numerical": {
+     "1pt,k=1": 3072,
+     "1pt,k=2": 1536,
+     "1pt,k=3": 1024,
+     "2pt,k=1": 768,
+     "2pt,k=2": 384,
+     "2pt,k=3": 256,
+     "3pt,k=1": 342,
+     "3pt,k=2": 171,
+     "3pt,k=3": 114
+    },
+    "n_total": {
+     "1pt,k=1": 6342,
+     "1pt,k=3": 4294,
+     "2pt,k=1": 1586,
+     "2pt,k=3": 1074,
+     "3pt,k=1": 705,
+     "3pt,k=3": 478
+    }
+   }
+  }
+ }
+}

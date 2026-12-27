@@ -1,0 +1,168 @@
+{
+ "acc_change_z": {
+  "rms": 0.7489188885973278,
+  "max_abs": 1.3745814899772424,
+  "within_1.96": 18,
+  "n": 18
+ },
+ "early_gaps_flip_max": {
+  "counted": [
+   15,
+   26
+  ],
+  "direct": [
+   12,
+   18
+  ],
+  "fast_dllm": [
+   14,
+   16
+  ]
+ },
+ "early_gaps_flip_mean": {
+  "counted": [
+   15,
+   26
+  ],
+  "direct": [
+   12,
+   18
+  ],
+  "fast_dllm": [
+   13,
+   16
+  ]
+ },
+ "early_gaps_flip_min": {
+  "counted": [
+   13,
+   26
+  ],
+  "direct": [
+   10,
+   18
+  ],
+  "fast_dllm": [
+   12,
+   16
+  ]
+ },
+ "dream": {
+  "any_flip_over_3": {
+   "fd": 8.86,
+   "dapd": 15.39,
+   "dawn": 10.75
+  },
+  "mean_flip": {
+   "fd": 5.9,
+   "dapd": 10.26,
+   "dawn": 7.17
+  },
+  "one_batch_error_expected": 0.8,
+  "one_batch_error_observed": 0.63,
+  "decoder_correctness_disagreement_b1": {
+   "fd-dapd": 17.54,
+   "fd-dawn": 3.87,
+   "dapd-dawn": 18.14
+  },
+  "averaged_gap": {
+   "fd-dapd": [
+    2.84,
+    0.8,
+    4.84
+   ],
+   "fd-dawn": [
+    1.18,
+    0.32,
+    2.06
+   ],
+   "dapd-dawn": [
+    -1.66,
+    -3.58,
+    0.34
+   ]
+  },
+  "fp32 [flips, text differs, n, bf16 flips, bf16 text differs]": {
+   "fd": [
+    0,
+    0,
+    60,
+    4,
+    32
+   ],
+   "dapd": [
+    0,
+    0,
+    60,
+    6,
+    47
+   ],
+   "dawn": [
+    0,
+    0,
+    60,
+    6,
+    37
+   ]
+  }
+ },
+ "llada": {
+  "any_flip_over_3": {
+   "fd": 6.1,
+   "dapd": 15.31,
+   "dawn": 9.03
+  },
+  "mean_flip": {
+   "fd": 4.07,
+   "dapd": 10.2,
+   "dawn": 6.02
+  },
+  "one_batch_error_expected": 0.74,
+  "one_batch_error_observed": 0.4,
+  "decoder_correctness_disagreement_b1": {
+   "fd-dapd": 16.34,
+   "fd-dawn": 8.77,
+   "dapd-dawn": 16.85
+  },
+  "averaged_gap": {
+   "fd-dapd": [
+    1.98,
+    0.06,
+    3.9
+   ],
+   "fd-dawn": [
+    1.58,
+    0.11,
+    3.04
+   ],
+   "dapd-dawn": [
+    -0.4,
+    -2.29,
+    1.49
+   ]
+  },
+  "fp32 [flips, text differs, n, bf16 flips, bf16 text differs]": {
+   "fd": [
+    0,
+    0,
+    40,
+    0,
+    22
+   ],
+   "dapd": [
+    1,
+    3,
+    40,
+    4,
+    37
+   ],
+   "dawn": [
+    0,
+    0,
+    40,
+    1,
+    26
+   ]
+  }
+ }
+}

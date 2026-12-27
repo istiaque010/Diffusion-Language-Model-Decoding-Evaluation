@@ -1,0 +1,1 @@
+{"model": ["Dream-org/Dream-v0-Instruct-7B", "05334cb9faaf763692dcf9d8737c642be2b2a6ae"], "gpu": "Tesla T4", "gpus": 2, "torch": "2.11.0+cu130", "dtype": "fp16", "launch_blocking": "1", "done": {"dawn:1": 250, "dawn:16": 250}}
